@@ -1,7 +1,7 @@
 [
     {
         "id": "PetWise", 
-        "techStack": ["TypeScript", "Nextjs", "Azure", "Prisma", "TailwindCSS"], 
+        "techStack": ["TypeScript", "React","Nextjs", "Azure", "TailwindCSS"], 
         "description": "PetWise helps prospective pet adopters decide if they are ready for pet ownership and finds pets that fit their lifestyle based on budget, living space, and schedule.", 
         "startDate": "SEP 2026",
         "endDate": "",

@@ -2,4 +2,5 @@
 
 @theme {
     --font-mono: var(--font-inconsolata);
+    --breakpoint-3xl: 125rem;
 }

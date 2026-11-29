@@ -9,11 +9,17 @@ const resumeLink=`${import.meta.env.BASE_URL}resume.pdf`;
 const projects = await getCollection("projects");
 ---
 
-<div class="flex flex-row gap-10 lg:gap-15 mt-15"> 
-    <div class="bg-gray-800 text-white p-2 hidden md:block md:min-w-100 md:h-80 lg:min-w-150 lg:h-120">
-        Display
+<div class="flex flex-row gap-10 lg:gap-15 my-10 md:my-auto"> 
+    <div class="bg-gray-100 p-2 outline outline-gray-200 hidden md:block md:min-w-100 md:h-80 lg:min-w-150 lg:h-120">
+        <!-- <img src="/images/petwise.png" alt="PetWise" class="object-cover h-full w-full"/> -->
+        <h1 class="text-xl lg:text-2xl">PetWise</h1>
+        <p class="text-sm lg:text-base">A pet adoption matching platform</p>
+        <ul class="text-xs lg:text-sm">
+            <li> - Bullet</li>
+            <li> - Bullet</li>
+        </ul>
     </div>
-    <div class="space-y-2">
+    <div class="space-y-3">
         {projects.map((project) => (
             <ProjectLink project={{id: project.data.id, description: project.data.description, startDate: project.data.startDate, endDate: project.data.endDate, demoLink: project.data.demoLink, repoLink: project.data.repoLink}}> 
                 <StackIcons stackList={project.data.techStack} /> 
