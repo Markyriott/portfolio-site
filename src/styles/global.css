@@ -4,3 +4,22 @@
     --font-mono: var(--font-inconsolata);
     --breakpoint-3xl: 125rem;
 }
+
+
+@utility load-y-* {
+  @apply opacity-100 translate-y-0 [transition:opacity_1300ms_ease,translate_1000ms_ease];
+
+  @starting-style {
+    opacity: 0;
+    translate: 0 --spacing(--value(integer));
+  }
+}
+
+@utility load-x-* {
+  @apply opacity-100 translate-x-0 [transition:opacity_1400ms_ease,translate_1300ms_ease];
+
+  @starting-style {
+    opacity: 0;
+    translate: calc(--spacing(--value(integer)) * -1) 0;
+  }
+}
