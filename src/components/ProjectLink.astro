@@ -15,11 +15,11 @@ interface Props {
 const { project } = Astro.props;
 ---
 
-<div class="p-2 w-full max-w-3xl transition duration-100 hover:bg-gray-100 hover:outline hover:outline-gray-400">
+<div class="p-2 w-full max-w-3xl  transition duration-10 hover:bg-gray-100 hover:outline hover:outline-gray-300">
     <div class="flex gap-x-2 items-center flex-wrap">
-        <p class="text-sm text-wrap text-gray-600">{project.startDate} — {project.endDate? project.endDate : "PRESENT"}</p>
+        <p class="text-md md:text-lg font-bold">{project.id}</p>
         <span class="text-sm text-gray-400">|</span>
-        <p class="text-md font-bold">{project.id}</p>
+        <p class="text-sm text-wrap text-gray-600">{project.startDate} — {project.endDate? project.endDate : "PRESENT"}</p>
         <slot/>
     </div>
     <p class="text-md ml-2 text-wrap">{project.description}</p>
