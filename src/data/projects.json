@@ -3,8 +3,7 @@
         "id": "PetWise", 
         "techStack": ["TypeScript", "React","Nextjs", "Azure", "TailwindCSS"], 
         "description": "PetWise helps prospective pet adopters decide if they are ready for pet ownership and finds pets that fit their lifestyle based on budget, living space, and schedule.", 
-        "startDate": "SEP 2026",
-        "endDate": "",
+        "startDate": "2026-09",
         "media": "", 
         "demoLink": "", 
         "repoLink": ""
@@ -12,9 +11,8 @@
     {
         "id": "Portfolio Website", 
         "techStack": ["TypeScript", "Astro", "TailwindCSS"], 
-        "description": "A portfolio website showcasing my most recent projects.", 
-        "startDate": "NOV 2026",
-        "endDate": "",
+        "description": "This portfolio website showcasing my most recent projects.", 
+        "startDate": "2026-11",
         "media": "", 
         "demoLink": "", 
         "repoLink": "https://github.com/Markyriott/portfolio-site"

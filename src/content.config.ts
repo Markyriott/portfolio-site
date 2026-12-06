@@ -16,6 +16,7 @@ const techStackEnum = z.enum([
     "Spring Boot",
     "Python",
     "C++",
+    "Go",
     "PostgreSQL",
     "MySQL",
     "SQLite",
@@ -29,8 +30,8 @@ const projects = defineCollection({
     schema: z.object({
         id: z.string(),
         description: z.string().max(180),
-        startDate: z.string(),
-        endDate: z.string().optional(),
+        startDate: z.coerce.date(),
+        endDate: z.coerce.date().optional(),
         media: z.string().optional(),
         demoLink: z.string().optional(),
         repoLink: z.string().optional(),

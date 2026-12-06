@@ -5,12 +5,14 @@ interface Props {
     project: {
         id: string,
         description: string,
-        startDate: string,
-        endDate?: string,
+        startDate: Date,
+        endDate?: Date,
         demoLink?: string,
         repoLink?: string
     }
 };
+
+const formatter = new Intl.DateTimeFormat("en-US", { month: "short", year: "numeric", timeZone: "UTC" });
 
 const { project } = Astro.props;
 ---
@@ -19,7 +21,7 @@ const { project } = Astro.props;
     <div class="flex gap-x-2 items-center flex-wrap">
         <p class="text-md md:text-lg font-bold">{project.id}</p>
         <span class="text-sm text-gray-400">|</span>
-        <p class="text-sm text-wrap text-gray-600">{project.startDate} — {project.endDate? project.endDate : "PRESENT"}</p>
+        <p class="text-sm text-wrap text-gray-600">{formatter.format(project.startDate).toUpperCase()} — {project.endDate? formatter.format(project.endDate).toUpperCase() : "PRESENT"}</p>
         <slot/>
     </div>
     <p class="text-md ml-2 text-wrap">{project.description}</p>

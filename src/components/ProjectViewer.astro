@@ -4,9 +4,11 @@ import ProjectLink from "./ProjectLink.astro";
 import StackIcons from "./StackIcons.astro";
 import Link from "./Link.astro";
 
-const resumeLink=`${import.meta.env.BASE_URL}/kevinharriotresume.pdf`;
+const resumeLink=`${import.meta.env.BASE_URL}kevinharriottresume.pdf`;
 
-const projects = await getCollection("projects");
+const projects = (await getCollection("projects")).sort(
+    (a,b) => a.data.startDate.valueOf() - b.data.startDate.valueOf()
+);
 ---
 
 <div class="flex flex-row gap-10 lg:gap-15 my-10 md:my-auto"> 
@@ -20,7 +22,7 @@ const projects = await getCollection("projects");
         </ul>
     </div>
     <div class="space-y-2 load-y-7">
-        {projects.map((project) => (
+        {projects.map((project) => ( project.data.startDate &&
             <ProjectLink project={{id: project.data.id, description: project.data.description, startDate: project.data.startDate, endDate: project.data.endDate, demoLink: project.data.demoLink, repoLink: project.data.repoLink}}> 
                 <StackIcons stackList={project.data.techStack} /> 
             </ProjectLink>
