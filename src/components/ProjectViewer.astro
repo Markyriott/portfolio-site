@@ -4,7 +4,7 @@ import ProjectLink from "./ProjectLink.astro";
 import StackIcons from "./StackIcons.astro";
 import Link from "./Link.astro";
 
-const resumeLink=`${import.meta.env.BASE_URL}kevinharriottresume.pdf`;
+const resumeLink=`${import.meta.env.BASE_URL}/kevinharriottresume.pdf`;
 
 const projects = (await getCollection("projects")).sort(
     (a,b) => a.data.startDate.valueOf() - b.data.startDate.valueOf()
